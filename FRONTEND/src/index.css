@@ -1,0 +1,315 @@
+/* index.css */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --primary-50: #f0fdf4;
+  --primary-100: #dcfce7;
+  --primary-200: #bbf7d0;
+  --primary-300: #86efac;
+  --primary-400: #4ade80;
+  --primary-500: #22c55e;
+  --primary-600: #16a34a;
+  --primary-700: #15803d;
+  --primary-800: #166534;
+  --primary-950: #052e16;
+
+  --secondary-50: #f8fafc;
+  --secondary-100: #f1f5f9;
+  --secondary-200: #e2e8f0;
+  --secondary-300: #cbd5e1;
+  --secondary-400: #94a3b8;
+  --secondary-500: #64748b;
+  --secondary-600: #475569;
+  --secondary-700: #334155;
+  --secondary-800: #1e293b;
+  --secondary-900: #0f172a;
+
+  --bg-main: #f0f4f8;
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+
+  --header-height: 80px;
+  --border-radius: 16px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--secondary-900);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.container {
+  height: calc(100vh - 64px);
+  padding: 1.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Navbar */
+.navbar {
+  height: 64px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 0 2rem;
+  box-shadow: var(--shadow-sm);
+  border-bottom: 1px solid var(--secondary-200);
+  z-index: 1000;
+  position: relative;
+}
+
+.logo {
+  height: 40px;
+  object-fit: contain;
+  transition: transform 0.2s;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+/* Header Section */
+.header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 1.25rem 2rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm);
+  border-bottom: 4px solid var(--primary-500);
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--secondary-900);
+  letter-spacing: -0.025em;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.25rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn.excel {
+  background-color: var(--primary-600);
+  color: white;
+}
+
+.btn.excel:hover {
+  background-color: var(--primary-700);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.25);
+}
+
+.btn.pdf {
+  background-color: var(--secondary-800);
+  color: white;
+}
+
+.btn.pdf:hover {
+  background-color: var(--secondary-900);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(30, 41, 59, 0.25);
+}
+
+/* Filter Section */
+.filter-section {
+  display: flex;
+  gap: 2rem;
+  background-color: #ffffff;
+  padding: 1.25rem 2rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm);
+  border-left: 6px solid var(--primary-500);
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.filter-group label {
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: var(--secondary-500);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.filter-select {
+  padding: 0.625rem 2.5rem 0.625rem 1rem;
+  border-radius: 10px;
+  border: 1.5px solid var(--secondary-200);
+  background-color: var(--secondary-50);
+  color: var(--secondary-900);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%2364748b'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 1rem;
+  transition: all 0.2s;
+  min-width: 200px;
+}
+
+.filter-select:hover {
+  border-color: var(--primary-400);
+  background-color: #ffffff;
+}
+
+.filter-select:focus {
+  outline: none;
+  border-color: var(--primary-500);
+  box-shadow: 0 0 0 4px var(--primary-100);
+  background-color: #ffffff;
+}
+
+/* Table Wrapper */
+.table-wrapper {
+  flex: 1;
+  background: #ffffff;
+  border-radius: var(--border-radius);
+  overflow: auto;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--secondary-200);
+  position: relative;
+}
+
+/* Table Design */
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.table thead th {
+  padding: 12px 20px;
+  background-color: var(--primary-600);
+  color: white;
+  border-bottom: 2px solid var(--primary-700);
+  border-right: 1px solid var(--primary-700);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.table thead th.district-header {
+  left: 0;
+  z-index: 100;
+  text-align: left;
+}
+
+.table thead th.sub {
+  top: 100px;
+  background-color: var(--primary-50);
+  color: var(--primary-800);
+  border-bottom: 2px solid var(--primary-500);
+  border-right: 1px solid var(--primary-100);
+  font-size: 10px;
+  height: 44px;
+}
+
+.table td {
+  padding: 16px;
+  font-size: 0.9rem;
+  color: var(--secondary-700);
+  border-bottom: 1px solid var(--secondary-100);
+  transition: background-color 0.1s;
+}
+
+.table td.district-cell {
+  position: sticky;
+  left: 0;
+  background-color: white;
+  z-index: 5;
+  font-weight: 700;
+  color: var(--secondary-900);
+  border-right: 2px solid var(--secondary-100);
+}
+
+.alt-row td {
+  background-color: #fcfdfd;
+}
+
+.alt-row td.district-cell {
+  background-color: #fcfdfd;
+}
+
+.table tr:hover td {
+  background-color: var(--primary-50) !important;
+}
+
+.target-cell {
+  text-align: center;
+  font-weight: 600;
+  color: var(--primary-700);
+}
+
+.achieved-cell {
+  text-align: center;
+  font-weight: bold;
+  color: var(--secondary-800);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.container>* {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+.container>*:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.container>*:nth-child(3) {
+  animation-delay: 0.2s;
+}

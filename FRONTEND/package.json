@@ -1,0 +1,53 @@
+{
+  "name": "geo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/district-dashboard.umd.js",
+  "module": "./dist/district-dashboard.es.js",
+  "exports": {
+    ".": {
+      "import": "./dist/district-dashboard.es.js",
+      "require": "./dist/district-dashboard.umd.js"
+    },
+    "./dist/style.css": "./dist/lib-index.css"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:lib": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "exceljs": "^4.4.0",
+    "express": "^5.2.1",
+    "file-saver": "^2.0.5",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.7",
+    "leaflet": "^1.9.4",
+    "mysql2": "^3.20.0",
+    "react": ">=18",
+    "react-dom": ">=18",
+    "react-leaflet": "^5.0.0",
+    "react-router-dom": "^7.13.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.4.0",
+    "vite": "^8.0.1",
+    "vite-plugin-lib-inject-css": "^2.2.2"
+  }
+}

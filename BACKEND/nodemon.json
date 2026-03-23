@@ -1,0 +1,12 @@
+{
+    "watch": [
+        "src"
+    ],
+    "ext": "js,json,.env",
+    "ignore": [
+        "node_modules",
+        "venv"
+    ],
+    "delay": 500,
+    "exec": "node src/server.js"
+}
